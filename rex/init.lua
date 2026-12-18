@@ -27,6 +27,7 @@ tab_config = {
   dir = "~/dev",
   modes = {
     { name = "new_claude_tab", title = "New Claude Tab", input = "claude" },
+    { name = "new_claude_remote_control_tab", title = "New Claude Remote Control Tab", input = "claude remote-control" },
     { name = "new_codex_tab",  title = "New Codex Tab",  input = "codex" },
     { name = "new_shell_tab",  title = "New Shell Tab" },
   },
